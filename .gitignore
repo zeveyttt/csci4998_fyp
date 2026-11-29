@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+
+# generated / large assets
+data/vector_index/
+data/uploads/
+output/
+runs/
+*.pt
+*.onnx
+!models/yolov8n-seg-food30.pt
