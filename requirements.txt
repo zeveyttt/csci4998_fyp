@@ -1,0 +1,12 @@
+# Use Python 3.11 or 3.12. Install with: python -m pip install -r requirements.txt
+numpy>=1.26,<2.3
+pandas>=2.2
+PyYAML>=6.0
+opencv-python>=4.9
+Pillow>=10.0
+ultralytics>=8.4
+torch>=2.5
+torchvision>=0.20
+transformers>=4.41
+huggingface_hub>=0.23
+sentence-transformers>=2.5

@@ -1,0 +1,29 @@
+{
+  "pair_id": "apple2-1__apple2-3",
+  "before_image": "apple2-1__apple2-3_before.jpg",
+  "after_image": "apple2-1__apple2-3_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 37.43,
+      "pixels_per_cm": 142.76
+    },
+    "after": {
+      "tilt_deg": 38.01,
+      "pixels_per_cm": 148.9
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "apple",
+      "role": "before",
+      "area_cm2": 81.09
+    },
+    {
+      "id": "after-0",
+      "name": "apple",
+      "role": "after",
+      "area_cm2": 36.0
+    }
+  ]
+}

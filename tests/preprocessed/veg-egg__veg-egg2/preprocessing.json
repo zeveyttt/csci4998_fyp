@@ -1,0 +1,29 @@
+{
+  "pair_id": "veg-egg__veg-egg2",
+  "before_image": "veg-egg__veg-egg2_before.jpg",
+  "after_image": "veg-egg__veg-egg2_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 31.75,
+      "pixels_per_cm": 142.78
+    },
+    "after": {
+      "tilt_deg": 30.62,
+      "pixels_per_cm": 142.92
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "egg",
+      "role": "before",
+      "area_cm2": 30.99
+    },
+    {
+      "id": "after-0",
+      "name": "egg",
+      "role": "after",
+      "area_cm2": 19.32
+    }
+  ]
+}

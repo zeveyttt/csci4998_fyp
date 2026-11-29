@@ -1,0 +1,32 @@
+You receive before/after meal photos, each detected food item's mask footprint area in cm2, its food class, and the camera tilt/scale of BOTH images. The mask areas may be wrong. Estimate the ACTUAL consumed weight in grams for each food, correcting the mask if needed. Return ONLY valid JSON:
+{"items":[{"name":"<food>","intake_g":<number>}],"reasoning":"<short>"}
+
+Detected items and both camera calibrations (correct if wrong):
+{
+  "coins": {
+    "before": {
+      "tilt_deg": 38.47,
+      "pixels_per_cm": 145.72
+    },
+    "after": {
+      "tilt_deg": 36.43,
+      "pixels_per_cm": 153.45
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "apple",
+      "role": "before",
+      "area_cm2": 73.23
+    },
+    {
+      "id": "after-0",
+      "name": "apple",
+      "role": "after",
+      "area_cm2": 36.51
+    }
+  ]
+}
+
+Before and after photos are attached. Return JSON only.

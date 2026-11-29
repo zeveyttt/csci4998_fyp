@@ -1,0 +1,35 @@
+{
+  "pair_id": "apple1-1__apple1-4",
+  "before_image": "apple1-1__apple1-4_before.jpg",
+  "after_image": "apple1-1__apple1-4_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 37.87,
+      "pixels_per_cm": 156.58
+    },
+    "after": {
+      "tilt_deg": 41.88,
+      "pixels_per_cm": 165.44
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "apple",
+      "role": "before",
+      "area_cm2": 42.03
+    },
+    {
+      "id": "after-0",
+      "name": "apple",
+      "role": "after",
+      "area_cm2": 36.87
+    },
+    {
+      "id": "after-1",
+      "name": "water",
+      "role": "after",
+      "area_cm2": 4.48
+    }
+  ]
+}

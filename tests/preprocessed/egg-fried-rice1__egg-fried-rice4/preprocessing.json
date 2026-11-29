@@ -1,0 +1,29 @@
+{
+  "pair_id": "egg-fried-rice1__egg-fried-rice4",
+  "before_image": "egg-fried-rice1__egg-fried-rice4_before.jpg",
+  "after_image": "egg-fried-rice1__egg-fried-rice4_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 37.58,
+      "pixels_per_cm": 140.28
+    },
+    "after": {
+      "tilt_deg": 32.77,
+      "pixels_per_cm": 133.5
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "rice",
+      "role": "before",
+      "area_cm2": 181.72
+    },
+    {
+      "id": "after-0",
+      "name": "rice",
+      "role": "after",
+      "area_cm2": 87.95
+    }
+  ]
+}

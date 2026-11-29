@@ -1,0 +1,35 @@
+{
+  "pair_id": "apple-slice1-1__apple-slice1-3",
+  "before_image": "apple-slice1-1__apple-slice1-3_before.jpg",
+  "after_image": "apple-slice1-1__apple-slice1-3_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 34.85,
+      "pixels_per_cm": 171.52
+    },
+    "after": {
+      "tilt_deg": 35.92,
+      "pixels_per_cm": 159.32
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "apple",
+      "role": "before",
+      "area_cm2": 84.35
+    },
+    {
+      "id": "after-0",
+      "name": "bread-white",
+      "role": "after",
+      "area_cm2": 32.9
+    },
+    {
+      "id": "after-1",
+      "name": "apple",
+      "role": "after",
+      "area_cm2": 33.09
+    }
+  ]
+}

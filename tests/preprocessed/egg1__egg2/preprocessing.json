@@ -1,0 +1,29 @@
+{
+  "pair_id": "egg1__egg2",
+  "before_image": "egg1__egg2_before.jpg",
+  "after_image": "egg1__egg2_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 28.81,
+      "pixels_per_cm": 139.61
+    },
+    "after": {
+      "tilt_deg": 30.24,
+      "pixels_per_cm": 129.59
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "egg",
+      "role": "before",
+      "area_cm2": 56.32
+    },
+    {
+      "id": "after-0",
+      "name": "egg",
+      "role": "after",
+      "area_cm2": 28.32
+    }
+  ]
+}

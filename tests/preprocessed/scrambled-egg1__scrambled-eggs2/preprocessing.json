@@ -1,0 +1,16 @@
+{
+  "pair_id": "scrambled-egg1__scrambled-eggs2",
+  "before_image": "scrambled-egg1__scrambled-eggs2_before.jpg",
+  "after_image": "scrambled-egg1__scrambled-eggs2_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 30.79,
+      "pixels_per_cm": 161.74
+    },
+    "after": {
+      "tilt_deg": 33.94,
+      "pixels_per_cm": 169.66
+    }
+  },
+  "items": []
+}

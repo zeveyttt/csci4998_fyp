@@ -1,0 +1,464 @@
+# Auto-generated base values from USDA SR Legacy
+# Source: https://fdc.nal.usda.gov/download-datasets
+# height.base_cm comes from scripts/build_nutrition_db.py
+# height.scale / height.samples are maintained by scripts/calibrate_heights.py
+# effective_height_cm = height.base_cm * height.scale
+
+apple:
+  class_id: 0
+  category: fruit
+  usda_description: Apples, raw, with skin (Includes foods for USDA's Food Distribution
+    Program)
+  usda_fdc_id: 171688
+  density_g_per_cm3: 0.78
+  height:
+    base_cm: 5.0
+    scale: 1.04796
+    samples:
+    - measured_g: 22.0
+      estimated_g: 13.3
+      ratio: 1.654135
+      date: '2026-11-22'
+      note: intake-level apple1-1->1-4
+    - measured_g: 106.6
+      estimated_g: 170.2
+      ratio: 0.626322
+      date: '2026-11-22'
+      note: intake-level apple2-1->2-3
+    - measured_g: 110.0
+      estimated_g: 127.4
+      ratio: 0.863422
+      date: '2026-11-22'
+      note: intake-level apple2-2->2-4
+  cal_per_gram: 0.52
+  protein_per_g: 0.0026
+  carbs_per_g: 0.1381
+  fat_per_g: 0.0017
+avocado:
+  class_id: 1
+  category: fruit
+  usda_description: Avocados, raw, all commercial varieties
+  usda_fdc_id: 171705
+  density_g_per_cm3: 0.92
+  height:
+    base_cm: 7.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 1.6
+  protein_per_g: 0.02
+  carbs_per_g: 0.0853
+  fat_per_g: 0.1466
+banana:
+  class_id: 2
+  category: fruit
+  usda_description: Bananas, raw
+  usda_fdc_id: 173944
+  density_g_per_cm3: 0.82
+  height:
+    base_cm: 4.0
+    scale: 0.56278
+    samples:
+    - measured_g: 40.5
+      estimated_g: 92.1
+      ratio: 0.439739
+      date: '2026-11-22'
+      note: intake-level banana1-1->1-3
+    - measured_g: 40.5
+      estimated_g: 78.6
+      ratio: 0.515267
+      date: '2026-11-22'
+      note: intake-level banana1-2->1-4
+    - measured_g: 25.3
+      estimated_g: 34.5
+      ratio: 0.733333
+      date: '2026-11-22'
+      note: intake-level banana2-1->2-3
+  cal_per_gram: 0.89
+  protein_per_g: 0.0109
+  carbs_per_g: 0.2284
+  fat_per_g: 0.0033
+bread-white:
+  class_id: 3
+  category: baked
+  usda_description: Bread, white, commercially prepared (includes soft bread crumbs)
+  usda_fdc_id: 174924
+  density_g_per_cm3: 0.25
+  height:
+    base_cm: 1.2
+    scale: 1.0
+    samples: []
+  cal_per_gram: 2.66
+  protein_per_g: 0.0885
+  carbs_per_g: 0.4942
+  fat_per_g: 0.0333
+bread-wholemeal:
+  class_id: 4
+  category: baked
+  usda_description: Bread, whole-wheat, commercially prepared
+  usda_fdc_id: 172688
+  density_g_per_cm3: 0.26
+  height:
+    base_cm: 1.2
+    scale: 1.0
+    samples: []
+  cal_per_gram: 2.52
+  protein_per_g: 0.1245
+  carbs_per_g: 0.4271
+  fat_per_g: 0.035
+broccoli:
+  class_id: 5
+  category: vegetable
+  usda_description: Broccoli, raw
+  usda_fdc_id: 170379
+  density_g_per_cm3: 0.35
+  height:
+    base_cm: 5.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.34
+  protein_per_g: 0.0282
+  carbs_per_g: 0.0664
+  fat_per_g: 0.0037
+butter:
+  class_id: 6
+  category: dairy
+  usda_description: Butter, salted
+  usda_fdc_id: 173410
+  density_g_per_cm3: 0.91
+  height:
+    base_cm: 1.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 7.17
+  protein_per_g: 0.0085
+  carbs_per_g: 0.0006
+  fat_per_g: 0.8111
+carrot:
+  class_id: 7
+  category: vegetable
+  usda_description: Carrots, raw
+  usda_fdc_id: 170393
+  density_g_per_cm3: 0.65
+  height:
+    base_cm: 3.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.41
+  protein_per_g: 0.0093
+  carbs_per_g: 0.0958
+  fat_per_g: 0.0024
+cheese:
+  class_id: 8
+  category: dairy
+  usda_description: Cheese, cheddar, sharp, sliced
+  usda_fdc_id: 170899
+  density_g_per_cm3: 1.1
+  height:
+    base_cm: 1.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 4.1
+  protein_per_g: 0.2425
+  carbs_per_g: 0.0213
+  fat_per_g: 0.3382
+chicken:
+  class_id: 9
+  category: protein
+  usda_description: Chicken, broilers or fryers, breast, meat only, cooked, roasted
+  usda_fdc_id: 171477
+  density_g_per_cm3: 0.95
+  height:
+    base_cm: 2.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 1.65
+  protein_per_g: 0.3102
+  carbs_per_g: 0.0
+  fat_per_g: 0.0357
+coffee-with-caffeine:
+  class_id: 10
+  category: beverage
+  usda_description: Beverages, coffee, brewed, prepared with tap water
+  usda_fdc_id: 171890
+  density_g_per_cm3: 1.0
+  height:
+    base_cm: 6.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.01
+  protein_per_g: 0.0012
+  carbs_per_g: 0.0
+  fat_per_g: 0.0002
+cucumber:
+  class_id: 11
+  category: vegetable
+  usda_description: Cucumber, with peel, raw
+  usda_fdc_id: 168409
+  density_g_per_cm3: 0.95
+  height:
+    base_cm: 2.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.15
+  protein_per_g: 0.0065
+  carbs_per_g: 0.0363
+  fat_per_g: 0.0011
+egg:
+  class_id: 12
+  category: protein
+  usda_description: Egg, whole, raw, fresh
+  usda_fdc_id: 171287
+  density_g_per_cm3: 1.03
+  height:
+    base_cm: 2.5
+    scale: 0.829049
+    samples:
+    - measured_g: 64.5
+      estimated_g: 77.8
+      ratio: 0.829049
+      date: '2026-11-20'
+      note: boiled egg (egg1, 1 egg)
+  cal_per_gram: 1.43
+  protein_per_g: 0.1256
+  carbs_per_g: 0.0072
+  fat_per_g: 0.0951
+espresso-with-caffeine:
+  class_id: 13
+  category: beverage
+  usda_description: Beverages, coffee, brewed, espresso, restaurant-prepared
+  usda_fdc_id: 171891
+  density_g_per_cm3: 1.0
+  height:
+    base_cm: 4.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.09
+  protein_per_g: 0.0012
+  carbs_per_g: 0.0167
+  fat_per_g: 0.0018
+hard-cheese:
+  class_id: 14
+  category: dairy
+  usda_description: Cheese, parmesan, hard
+  usda_fdc_id: 170848
+  density_g_per_cm3: 1.1
+  height:
+    base_cm: 1.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 3.92
+  protein_per_g: 0.3575
+  carbs_per_g: 0.0322
+  fat_per_g: 0.25
+jam:
+  class_id: 15
+  category: spread
+  usda_description: Jams and preserves
+  usda_fdc_id: 169641
+  density_g_per_cm3: 1.3
+  height:
+    base_cm: 1.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 2.78
+  protein_per_g: 0.0037
+  carbs_per_g: 0.6886
+  fat_per_g: 0.0007
+mixed-salad-chopped-without-sauce:
+  class_id: 16
+  category: vegetable
+  usda_description: Lettuce, green leaf, raw
+  usda_fdc_id: 169249
+  density_g_per_cm3: 0.35
+  height:
+    base_cm: 4.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.15
+  protein_per_g: 0.0136
+  carbs_per_g: 0.0287
+  fat_per_g: 0.0015
+  note: 'approx: SR Legacy has no plain mixed-salad entry'
+mixed-vegetables:
+  class_id: 17
+  category: vegetable
+  usda_description: Vegetables, mixed, frozen, cooked, boiled, drained, without salt
+  usda_fdc_id: 170472
+  density_g_per_cm3: 0.55
+  height:
+    base_cm: 3.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.65
+  protein_per_g: 0.0286
+  carbs_per_g: 0.1309
+  fat_per_g: 0.0015
+pasta-spaghetti:
+  class_id: 18
+  category: prepared
+  usda_description: Pasta, cooked, enriched, without added salt
+  usda_fdc_id: 169737
+  density_g_per_cm3: 0.7
+  height:
+    base_cm: 3.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 1.58
+  protein_per_g: 0.058
+  carbs_per_g: 0.3086
+  fat_per_g: 0.0093
+potatoes-steamed:
+  class_id: 19
+  category: vegetable
+  usda_description: Potatoes, boiled, cooked without skin, flesh, without salt
+  usda_fdc_id: 170440
+  density_g_per_cm3: 0.8
+  height:
+    base_cm: 3.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.86
+  protein_per_g: 0.0171
+  carbs_per_g: 0.2001
+  fat_per_g: 0.001
+rice:
+  class_id: 20
+  category: prepared
+  usda_description: Rice, white, long-grain, regular, enriched, cooked
+  usda_fdc_id: 168878
+  density_g_per_cm3: 0.9
+  height:
+    base_cm: 2.5
+    scale: 1.0
+    samples: []
+  cal_per_gram: 1.3
+  protein_per_g: 0.0269
+  carbs_per_g: 0.2817
+  fat_per_g: 0.0028
+salad-leaf-salad-green:
+  class_id: 21
+  category: vegetable
+  usda_description: Lettuce, green leaf, raw
+  usda_fdc_id: 169249
+  density_g_per_cm3: 0.3
+  height:
+    base_cm: 3.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.15
+  protein_per_g: 0.0136
+  carbs_per_g: 0.0287
+  fat_per_g: 0.0015
+sweet-pepper:
+  class_id: 22
+  category: vegetable
+  usda_description: Peppers, sweet, red, raw
+  usda_fdc_id: 170108
+  density_g_per_cm3: 0.55
+  height:
+    base_cm: 3.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.26
+  protein_per_g: 0.0099
+  carbs_per_g: 0.0603
+  fat_per_g: 0.003
+tea:
+  class_id: 23
+  category: beverage
+  usda_description: Beverages, tea, black, brewed, prepared with tap water
+  usda_fdc_id: 173227
+  density_g_per_cm3: 1.0
+  height:
+    base_cm: 6.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.01
+  protein_per_g: 0.0
+  carbs_per_g: 0.003
+  fat_per_g: 0.0
+tomato:
+  class_id: 24
+  category: vegetable
+  usda_description: Tomatoes, red, ripe, raw, year round average
+  usda_fdc_id: 170457
+  density_g_per_cm3: 0.95
+  height:
+    base_cm: 4.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.18
+  protein_per_g: 0.0088
+  carbs_per_g: 0.0389
+  fat_per_g: 0.002
+tomato-sauce:
+  class_id: 25
+  category: sauce
+  usda_description: Tomato products, canned, sauce
+  usda_fdc_id: 170054
+  density_g_per_cm3: 1.05
+  height:
+    base_cm: 1.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.24
+  protein_per_g: 0.012
+  carbs_per_g: 0.0531
+  fat_per_g: 0.003
+water:
+  class_id: 26
+  category: beverage
+  usda_description: null
+  usda_fdc_id: null
+  density_g_per_cm3: 1.0
+  height:
+    base_cm: 6.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.0
+  protein_per_g: 0.0
+  carbs_per_g: 0.0
+  fat_per_g: 0.0
+white-coffee-with-caffeine:
+  class_id: 27
+  category: beverage
+  usda_description: Beverages, coffee, brewed, prepared with tap water
+  usda_fdc_id: 171890
+  density_g_per_cm3: 1.0
+  height:
+    base_cm: 6.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.01
+  protein_per_g: 0.0012
+  carbs_per_g: 0.0
+  fat_per_g: 0.0002
+  note: 'approx: milk component not included'
+wine-red:
+  class_id: 28
+  category: beverage
+  usda_description: Alcoholic beverage, wine, table, red
+  usda_fdc_id: 173190
+  density_g_per_cm3: 1.0
+  height:
+    base_cm: 6.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.85
+  protein_per_g: 0.0007
+  carbs_per_g: 0.0261
+  fat_per_g: 0.0
+wine-white:
+  class_id: 29
+  category: beverage
+  usda_description: Alcoholic beverage, wine, table, white
+  usda_fdc_id: 174837
+  density_g_per_cm3: 1.0
+  height:
+    base_cm: 6.0
+    scale: 1.0
+    samples: []
+  cal_per_gram: 0.82
+  protein_per_g: 0.0007
+  carbs_per_g: 0.026
+  fat_per_g: 0.0

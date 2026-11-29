@@ -1,0 +1,29 @@
+{
+  "pair_id": "banana1-2__banana1-4",
+  "before_image": "banana1-2__banana1-4_before.jpg",
+  "after_image": "banana1-2__banana1-4_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 36.87,
+      "pixels_per_cm": 157.8
+    },
+    "after": {
+      "tilt_deg": 32.68,
+      "pixels_per_cm": 149.09
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "banana",
+      "role": "before",
+      "area_cm2": 54.76
+    },
+    {
+      "id": "after-0",
+      "name": "banana",
+      "role": "after",
+      "area_cm2": 33.58
+    }
+  ]
+}

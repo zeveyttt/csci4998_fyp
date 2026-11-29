@@ -1,0 +1,29 @@
+{
+  "pair_id": "veg3__veg4",
+  "before_image": "veg3__veg4_before.jpg",
+  "after_image": "veg3__veg4_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 33.85,
+      "pixels_per_cm": 150.6
+    },
+    "after": {
+      "tilt_deg": 29.37,
+      "pixels_per_cm": 130.37
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "cucumber",
+      "role": "before",
+      "area_cm2": 128.88
+    },
+    {
+      "id": "after-0",
+      "name": "cucumber",
+      "role": "after",
+      "area_cm2": 122.87
+    }
+  ]
+}

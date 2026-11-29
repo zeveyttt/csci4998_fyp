@@ -1,0 +1,132 @@
+[
+  {
+    "pair_id": "apple1-1__apple1-4",
+    "before_image": "apple1-1__apple1-4_before.jpg",
+    "after_image": "apple1-1__apple1-4_after.jpg"
+  },
+  {
+    "pair_id": "apple2-1__apple2-3",
+    "before_image": "apple2-1__apple2-3_before.jpg",
+    "after_image": "apple2-1__apple2-3_after.jpg"
+  },
+  {
+    "pair_id": "apple2-2__apple2-4",
+    "before_image": "apple2-2__apple2-4_before.jpg",
+    "after_image": "apple2-2__apple2-4_after.jpg"
+  },
+  {
+    "pair_id": "banana1-1__banana1-3",
+    "before_image": "banana1-1__banana1-3_before.jpg",
+    "after_image": "banana1-1__banana1-3_after.jpg"
+  },
+  {
+    "pair_id": "banana1-2__banana1-4",
+    "before_image": "banana1-2__banana1-4_before.jpg",
+    "after_image": "banana1-2__banana1-4_after.jpg"
+  },
+  {
+    "pair_id": "banana2-1__banana2-3",
+    "before_image": "banana2-1__banana2-3_before.jpg",
+    "after_image": "banana2-1__banana2-3_after.jpg"
+  },
+  {
+    "pair_id": "apple-slice1-1__apple-slice1-2",
+    "before_image": "apple-slice1-1__apple-slice1-2_before.jpg",
+    "after_image": "apple-slice1-1__apple-slice1-2_after.jpg"
+  },
+  {
+    "pair_id": "apple-slice1-1__apple-slice1-3",
+    "before_image": "apple-slice1-1__apple-slice1-3_before.jpg",
+    "after_image": "apple-slice1-1__apple-slice1-3_after.jpg"
+  },
+  {
+    "pair_id": "apple-slice1-2__apple-slice1-4",
+    "before_image": "apple-slice1-2__apple-slice1-4_before.jpg",
+    "after_image": "apple-slice1-2__apple-slice1-4_after.jpg"
+  },
+  {
+    "pair_id": "apple-banana1-1__apple-banana1-2",
+    "before_image": "apple-banana1-1__apple-banana1-2_before.jpg",
+    "after_image": "apple-banana1-1__apple-banana1-2_after.jpg"
+  },
+  {
+    "pair_id": "apple-banana1-1__apple-banana1-3",
+    "before_image": "apple-banana1-1__apple-banana1-3_before.jpg",
+    "after_image": "apple-banana1-1__apple-banana1-3_after.jpg"
+  },
+  {
+    "pair_id": "apple-banana2-1__apple-banana2-2",
+    "before_image": "apple-banana2-1__apple-banana2-2_before.jpg",
+    "after_image": "apple-banana2-1__apple-banana2-2_after.jpg"
+  },
+  {
+    "pair_id": "egg1__egg2",
+    "before_image": "egg1__egg2_before.jpg",
+    "after_image": "egg1__egg2_after.jpg"
+  },
+  {
+    "pair_id": "veg1__veg2",
+    "before_image": "veg1__veg2_before.jpg",
+    "after_image": "veg1__veg2_after.jpg"
+  },
+  {
+    "pair_id": "veg3__veg4",
+    "before_image": "veg3__veg4_before.jpg",
+    "after_image": "veg3__veg4_after.jpg"
+  },
+  {
+    "pair_id": "veg1__veg4",
+    "before_image": "veg1__veg4_before.jpg",
+    "after_image": "veg1__veg4_after.jpg"
+  },
+  {
+    "pair_id": "veg-egg__veg-egg2",
+    "before_image": "veg-egg__veg-egg2_before.jpg",
+    "after_image": "veg-egg__veg-egg2_after.jpg"
+  },
+  {
+    "pair_id": "veg-egg__veg-egg3",
+    "before_image": "veg-egg__veg-egg3_before.jpg",
+    "after_image": "veg-egg__veg-egg3_after.jpg"
+  },
+  {
+    "pair_id": "rice1__rice2",
+    "before_image": "rice1__rice2_before.jpg",
+    "after_image": "rice1__rice2_after.jpg"
+  },
+  {
+    "pair_id": "rice1__rice3",
+    "before_image": "rice1__rice3_before.jpg",
+    "after_image": "rice1__rice3_after.jpg"
+  },
+  {
+    "pair_id": "rice-egg1__rice-egg3",
+    "before_image": "rice-egg1__rice-egg3_before.jpg",
+    "after_image": "rice-egg1__rice-egg3_after.jpg"
+  },
+  {
+    "pair_id": "rice-egg1__rice-egg4",
+    "before_image": "rice-egg1__rice-egg4_before.jpg",
+    "after_image": "rice-egg1__rice-egg4_after.jpg"
+  },
+  {
+    "pair_id": "scrambled-egg1__scrambled-eggs2",
+    "before_image": "scrambled-egg1__scrambled-eggs2_before.jpg",
+    "after_image": "scrambled-egg1__scrambled-eggs2_after.jpg"
+  },
+  {
+    "pair_id": "egg-fried-rice1__egg-fried-rice2",
+    "before_image": "egg-fried-rice1__egg-fried-rice2_before.jpg",
+    "after_image": "egg-fried-rice1__egg-fried-rice2_after.jpg"
+  },
+  {
+    "pair_id": "egg-fried-rice1__egg-fried-rice3",
+    "before_image": "egg-fried-rice1__egg-fried-rice3_before.jpg",
+    "after_image": "egg-fried-rice1__egg-fried-rice3_after.jpg"
+  },
+  {
+    "pair_id": "egg-fried-rice1__egg-fried-rice4",
+    "before_image": "egg-fried-rice1__egg-fried-rice4_before.jpg",
+    "after_image": "egg-fried-rice1__egg-fried-rice4_after.jpg"
+  }
+]

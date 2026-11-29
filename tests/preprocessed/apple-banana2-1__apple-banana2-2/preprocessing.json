@@ -1,0 +1,29 @@
+{
+  "pair_id": "apple-banana2-1__apple-banana2-2",
+  "before_image": "apple-banana2-1__apple-banana2-2_before.jpg",
+  "after_image": "apple-banana2-1__apple-banana2-2_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 30.07,
+      "pixels_per_cm": 142.84
+    },
+    "after": {
+      "tilt_deg": 32.89,
+      "pixels_per_cm": 153.41
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "bread-white",
+      "role": "before",
+      "area_cm2": 69.79
+    },
+    {
+      "id": "after-0",
+      "name": "apple",
+      "role": "after",
+      "area_cm2": 13.31
+    }
+  ]
+}

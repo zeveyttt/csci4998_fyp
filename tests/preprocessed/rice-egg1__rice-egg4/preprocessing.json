@@ -1,0 +1,29 @@
+{
+  "pair_id": "rice-egg1__rice-egg4",
+  "before_image": "rice-egg1__rice-egg4_before.jpg",
+  "after_image": "rice-egg1__rice-egg4_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 51.75,
+      "pixels_per_cm": 220.78
+    },
+    "after": {
+      "tilt_deg": 28.14,
+      "pixels_per_cm": 270.64
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "rice",
+      "role": "before",
+      "area_cm2": 65.99
+    },
+    {
+      "id": "after-0",
+      "name": "rice",
+      "role": "after",
+      "area_cm2": 19.09
+    }
+  ]
+}

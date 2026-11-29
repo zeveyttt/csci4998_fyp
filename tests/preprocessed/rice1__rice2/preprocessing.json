@@ -1,0 +1,29 @@
+{
+  "pair_id": "rice1__rice2",
+  "before_image": "rice1__rice2_before.jpg",
+  "after_image": "rice1__rice2_after.jpg",
+  "coins": {
+    "before": {
+      "tilt_deg": 37.05,
+      "pixels_per_cm": 144.88
+    },
+    "after": {
+      "tilt_deg": 37.05,
+      "pixels_per_cm": 146.58
+    }
+  },
+  "items": [
+    {
+      "id": "before-0",
+      "name": "rice",
+      "role": "before",
+      "area_cm2": 134.78
+    },
+    {
+      "id": "after-0",
+      "name": "rice",
+      "role": "after",
+      "area_cm2": 96.52
+    }
+  ]
+}

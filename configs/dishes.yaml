@@ -1,0 +1,16 @@
+# Composite dish recipes. Ingredients are resolved against the USDA knowledge
+# base by name (names that exist in nutrition_db.yaml use their exact fdc_id;
+# other names fall back to semantic retrieval in src/rag.py).
+
+fried_rice:
+  ingredients:
+    - {name: rice, grams: 200}
+    - {name: egg, grams: 50}
+    - {name: oil, grams: 10, fdc_id: 171411}
+    - {name: scallion, grams: 10}
+
+tomato_egg:
+  ingredients:
+    - {name: tomato, grams: 150}
+    - {name: egg, grams: 50}
+    - {name: oil, grams: 10, fdc_id: 171411}
