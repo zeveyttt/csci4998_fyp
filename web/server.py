@@ -271,10 +271,6 @@ INDEX_HTML = r"""<!doctype html>
 					<label for="after">Post-Meal Photo</label>
 					<input type="file" id="after" accept="image/*" required>
 				</div>
-				<div class="field">
-					<label for="dish">Dish (optional, e.g. fried_rice)</label>
-					<input type="text" id="dish" placeholder="fried_rice">
-				</div>
 			</div>
 			<button type="submit" id="btn">Start Analysis</button>
 		</form>
@@ -337,8 +333,6 @@ $("form").addEventListener("submit", async (e) => {
 	const fd = new FormData();
 	fd.append("before", before);
 	fd.append("after", after);
-	const dish = $("dish").value.trim();
-	if (dish) fd.append("dish", dish);
 
 	try {
 		const res = await fetch("/analyze", { method: "POST", body: fd });
@@ -655,10 +649,9 @@ class Handler(BaseHTTPRequestHandler):
 		after_path = UPLOAD_DIR / f"{sid}_after.jpg"
 		before_path.write_bytes(before)
 		after_path.write_bytes(after)
-		dish = fields.get("dish") or None
 
 		try:
-			result = self._analyze(before_path, after_path, sid, dish=dish)
+			result = self._analyze(before_path, after_path, sid)
 			self._json(200, result)
 		except Exception as exc:  # surface a readable message to the browser
 			self._json(500, {"error": f"Analysis failed: {exc}"})
@@ -695,8 +688,7 @@ class Handler(BaseHTTPRequestHandler):
 				fields[name] = part.get_payload(decode=True).decode("utf-8", "replace")
 		return files, fields
 
-	def _analyze(self, before_path: Path, after_path: Path, sid: str,
-				 dish: str | None = None) -> dict:
+	def _analyze(self, before_path: Path, after_path: Path, sid: str) -> dict:
 		from src.web_analysis import analyze
 		result = analyze(str(before_path), str(after_path), sid)
 		_sum = result.get("summary") or {}
